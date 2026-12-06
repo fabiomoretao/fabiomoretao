@@ -15,7 +15,7 @@ alt="Typing SVG"
 
 <br><br>
 
-<img src="https://img.shields.io/badge/ROLE-Software_Development_Intern-6D28D9?style=for-the-badge&labelColor=18181B" />
+<img src="https://img.shields.io/badge/ROLE-Full--Stack_Software_Developer-6D28D9?style=for-the-badge&labelColor=18181B" />
 <img src="https://img.shields.io/badge/FOCUS-Full--Stack_Development-7C3AED?style=for-the-badge&labelColor=18181B" />
 <img src="https://img.shields.io/badge/STUDYING-Software_Architecture-8B5CF6?style=for-the-badge&labelColor=18181B" />
 
@@ -60,7 +60,7 @@ alt="Typing SVG"
 
 <td width="60%" valign="top">
 
-Software Development Intern and Systems Analysis and Development student at FATEC Ourinhos, currently working at Chiptronic Tecnologia Automotiva on tracking and telematics solutions for fleet management across agriculture, construction and logistics.
+Full-Stack Software Developer at Chiptronic Tecnologia Automotiva, working on tracking and telematics solutions for fleet management across agriculture, construction and logistics. Systems Analysis and Development graduate from FATEC Ourinhos.
 
 My technical stack includes React.js, Next.js, Node.js, TypeScript, MySQL and PostgreSQL. I have participated in the development lifecycle of a software module from research and Figma prototyping to implementation, deployment and user feedback.
 
@@ -78,7 +78,7 @@ My current focus is strengthening my full-stack software development experience 
 name: Fábio Moretão
 
 role:
-  Software Development Intern
+  Full-Stack Software Developer
 
 focus:
   - Full-Stack Development
@@ -280,52 +280,71 @@ A selection of projects that demonstrate the technologies and concepts I've work
 
 <br>
 
-<!--
-
-==============================================================
-                     PROJECT TEMPLATE
-==============================================================
-
 <table>
 <tr>
 
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-## PROJECT NAME
+## BANCADA
 
-Short description of the application and its purpose.
+Multi-tenant SaaS for small musical-instrument repair shops. It tracks each work order from intake to delivery, with versioned estimates, and gives the customer a private tracking link with no account needed. Built with Guilherme Olimpio Rodrigues as our final project at FATEC.
 
 ### STACK
 
-`React` · `TypeScript` · `Node.js` · `PostgreSQL`
+`React 19` · `TypeScript` · `Node.js` · `Express 5` · `Kysely` · `SQLite / PostgreSQL` · `Zod` · `Vitest`
 
 ### HIGHLIGHTS
 
-- Technical decision
-- Relevant implementation
-- Architecture challenge
-- Interesting feature
+- Monorepo (npm workspaces) sharing Zod schemas, types and the work-order state machine between front end and API
+- Layered API (routes → service → repository) with each shop's data isolated from the others
+- Security: scrypt passwords, httpOnly session cookies, Origin check against CSRF, login rate limiting, 256-bit private links stored hashed and encrypted (AES-256-GCM)
+- Subscription plans with access limits enforced by the API itself, not just the UI
+- 109 automated tests (Vitest + Supertest) and a written record of every technical decision
 
 </td>
 
-<td width="40%" align="center">
+<td width="38%" align="center" valign="middle">
 
-<img src="PROJECT_SCREENSHOT" width="100%" />
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github)](https://github.com/fabiomoretao/bancada-saas)
 
-<br>
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github)](REPOSITORY_URL)
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-6D28D9?style=for-the-badge)](DEMO_URL)
+[![Decisions](https://img.shields.io/badge/Technical_Decisions-6D28D9?style=for-the-badge)](https://github.com/fabiomoretao/bancada-saas/blob/main/docs/decisoes.md)
 
 </td>
 
 </tr>
 </table>
 
-==============================================================
+<table>
+<tr>
 
--->
+<td width="62%" valign="top">
+
+## TIMBURI TOURISM PORTAL
+
+Tourism portal for Timburi (SP), built in partnership with the Municipal Tourism Department. It brings together attractions, lodging, dining, local guides, handicrafts and events, and gives each local business its own access to keep its page up to date.
+
+### STACK
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL`
+
+### HIGHLIGHTS
+
+- Access control with PostgreSQL Row Level Security: each partner can only change their own data
+- Authentication, invitations, password recovery and email notifications
+- Unit, database, HTTP, end-to-end (Playwright) and accessibility tests
+
+</td>
+
+<td width="38%" align="center" valign="middle">
+
+[![Live Prototype](https://img.shields.io/badge/Live_Prototype-6D28D9?style=for-the-badge)](https://timburiturismo-dev.vercel.app/)
+
+<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
+
+</td>
+
+</tr>
+</table>
 
 ---
 
