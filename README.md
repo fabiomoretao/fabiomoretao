@@ -319,6 +319,68 @@ Multi-tenant SaaS for small musical-instrument repair shops. It tracks each work
 
 <td width="62%" valign="top">
 
+## MINDFLOW
+
+Front end of a multi-tenant SaaS for mental-health clinics: patients, scheduling, finances and administration, with each clinic’s data fully isolated. Built as a team with Pedro Ferreira, working with branches and pull requests.
+
+### STACK
+
+`Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `HeroUI` · `React Hook Form` · `Zod` · `Vitest`
+
+### HIGHLIGHTS
+
+- Persisted session and protected private routes
+- Patients module integrated with the API, with modal workflows and authenticated profile photos
+- Reusable UI components: data table, metric cards and app shell
+- Thin pages: validation, state and HTTP live in hooks and a service layer
+
+</td>
+
+<td width="38%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td width="62%" valign="top">
+
+## TRANSPORTSOLVER
+
+Web app that solves the transportation problem from linear programming: given supply, demand and shipping costs, it finds how much to send on each route to minimize the total cost.
+
+### STACK
+
+`React` · `Vite` · `Zustand` · `javascript-lp-solver` · `jsPDF`
+
+### HIGHLIGHTS
+
+- Linear programming model built and solved in the browser, with no server
+- Handles unbalanced problems with dummy origins or destinations and explains the result
+- Results as an allocation table, a flow diagram and the model’s formulation
+- PDF export and light and dark themes
+
+</td>
+
+<td width="38%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td width="62%" valign="top">
+
 ## TIMBURI TOURISM PORTAL
 
 Tourism portal for Timburi (SP), built in partnership with the Municipal Tourism Department. It brings together attractions, lodging, dining, local guides, handicrafts and events, and gives each local business its own access to keep its page up to date.
