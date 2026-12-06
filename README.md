@@ -264,161 +264,13 @@ My experience in technology started with IT support and gradually moved toward s
 
 <!-- ========================================================= -->
 
-<!--                     FEATURED PROJECTS                     -->
-
-<!-- ========================================================= -->
-
-<div align="center">
-
-### `✦ 04 / SELECTED WORK ✦`
-
-# Featured Projects
-
-A selection of projects that demonstrate the technologies and concepts I've worked with.
-
-</div>
-
-<br>
-
-<table>
-<tr>
-
-<td width="62%" valign="top">
-
-## BANCADA
-
-Multi-tenant SaaS for small musical-instrument repair shops. It tracks each work order from intake to delivery, with versioned estimates, and gives the customer a private tracking link with no account needed. Built with Guilherme Olimpio Rodrigues as our final project at FATEC.
-
-### STACK
-
-`React 19` · `TypeScript` · `Node.js` · `Express 5` · `Kysely` · `SQLite / PostgreSQL` · `Zod` · `Vitest`
-
-### HIGHLIGHTS
-
-- Monorepo (npm workspaces) sharing Zod schemas, types and the work-order state machine between front end and API
-- Layered API (routes → service → repository) with each shop's data isolated from the others
-- Security: scrypt passwords, httpOnly session cookies, Origin check against CSRF, login rate limiting, 256-bit private links stored hashed and encrypted (AES-256-GCM)
-- Subscription plans with access limits enforced by the API itself, not just the UI
-- 109 automated tests (Vitest + Supertest) and a written record of every technical decision
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github)](https://github.com/fabiomoretao/bancada-saas)
-
-[![Decisions](https://img.shields.io/badge/Technical_Decisions-6D28D9?style=for-the-badge)](https://github.com/fabiomoretao/bancada-saas/blob/main/docs/decisoes.md)
-
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td width="62%" valign="top">
-
-## MINDFLOW
-
-Front end of a multi-tenant SaaS for mental-health clinics: patients, scheduling, finances and administration, with each clinic’s data fully isolated. Built as a team with Pedro Ferreira, working with branches and pull requests.
-
-### STACK
-
-`Next.js 15` · `React` · `TypeScript` · `Tailwind CSS` · `HeroUI` · `React Hook Form` · `Zod` · `Vitest`
-
-### HIGHLIGHTS
-
-- Persisted session and protected private routes
-- Patients module integrated with the API, with modal workflows and authenticated profile photos
-- Reusable UI components: data table, metric cards and app shell
-- Thin pages: validation, state and HTTP live in hooks and a service layer
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
-
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td width="62%" valign="top">
-
-## TRANSPORTSOLVER
-
-Web app that solves the transportation problem from linear programming: given supply, demand and shipping costs, it finds how much to send on each route to minimize the total cost.
-
-### STACK
-
-`React` · `Vite` · `Zustand` · `javascript-lp-solver` · `jsPDF`
-
-### HIGHLIGHTS
-
-- Linear programming model built and solved in the browser, with no server
-- Handles unbalanced problems with dummy origins or destinations and explains the result
-- Results as an allocation table, a flow diagram and the model’s formulation
-- PDF export and light and dark themes
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
-
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td width="62%" valign="top">
-
-## TIMBURI TOURISM PORTAL
-
-Tourism portal for Timburi (SP), built in partnership with the Municipal Tourism Department. It brings together attractions, lodging, dining, local guides, handicrafts and events, and gives each local business its own access to keep its page up to date.
-
-### STACK
-
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL`
-
-### HIGHLIGHTS
-
-- Access control with PostgreSQL Row Level Security: each partner can only change their own data
-- Authentication, invitations, password recovery and email notifications
-- Unit, database, HTTP, end-to-end (Playwright) and accessibility tests
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-[![Live Prototype](https://img.shields.io/badge/Live_Prototype-6D28D9?style=for-the-badge)](https://timburiturismo-dev.vercel.app/)
-
-<img src="https://img.shields.io/badge/Code-Private_repository-27272A?style=for-the-badge" />
-
-</td>
-
-</tr>
-</table>
-
----
-
-<!-- ========================================================= -->
-
 <!--                       GITHUB ACTIVITY                     -->
 
 <!-- ========================================================= -->
 
 <div align="center">
 
-### `✦ 05 / DEVELOPMENT LOG ✦`
+### `✦ 04 / DEVELOPMENT LOG ✦`
 
 # GitHub Activity
 
@@ -446,7 +298,7 @@ A quick overview of my public activity and repositories on GitHub.
 
 <div align="center">
 
-### `✦ 06 / CONTACT ✦`
+### `✦ 05 / CONTACT ✦`
 
 # Let's Connect
 
